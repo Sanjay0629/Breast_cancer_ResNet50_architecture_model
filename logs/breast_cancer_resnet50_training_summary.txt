@@ -1,0 +1,57 @@
+
+======================================================================
+RESNET50 TRAINING SUMMARY REPORT
+======================================================================
+
+📅 Training Date: 20260202_195242
+🏗️  Model: breast_cancer_resnet50
+
+📊 DATASET:
+   Training samples:   350
+   Validation samples: 76
+   Test samples:       76
+   Classes:            benign, malignant, normal
+
+⚙️  HYPERPARAMETERS:
+   Image size:         224x224
+   Batch size:         32
+   Total epochs:       50
+   Initial LR:         0.0001
+   Fine-tuning LR:     1e-05
+   Dropout rate:       0.5
+
+🎯 TRAINING RESULTS:
+   Final Training Accuracy:    0.8829 (88.29%)
+   Final Validation Accuracy:  0.6447 (64.47%)
+   Final Training Loss:        0.2787
+   Final Validation Loss:      0.8366
+   
+   Best Validation Accuracy:   0.6842 (68.42%)
+   Best Epoch:                 10
+
+💾 SAVED FILES:
+   Model:              D:\SheHealth Sneka final year project\models\breast_cancer_resnet50.h5
+   Best Model:         D:\SheHealth Sneka final year project\models\breast_cancer_resnet50_best.h5
+   Configuration:      D:\SheHealth Sneka final year project\models\breast_cancer_resnet50_config.json
+   Training History:   D:\SheHealth Sneka final year project\logs\breast_cancer_resnet50_history.csv
+   Training Plots:     D:\SheHealth Sneka final year project\Imgs\training_history_resnet50.png
+
+🎓 TRAINING STRATEGY:
+   Stage 1 (Epochs 1-15):   Feature extraction (frozen base model)
+   Stage 2 (Epochs 16-50):  Fine-tuning (top 20 layers unfrozen)
+
+🔧 CALLBACKS USED:
+   ✓ ModelCheckpoint (save best model)
+   ✓ EarlyStopping (patience=10)
+   ✓ ReduceLROnPlateau (patience=5)
+   ✓ TensorBoard logging
+   ✓ CSV logging
+
+🎯 NEXT STEPS:
+   1. Run model evaluation on test set (Notebook 3)
+   2. Generate confusion matrix and classification report
+   3. Analyze misclassifications
+   4. Generate Grad-CAM visualizations
+   5. Integrate model into Streamlit app
+
+======================================================================

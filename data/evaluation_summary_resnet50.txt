@@ -1,0 +1,71 @@
+
+======================================================================
+MODEL EVALUATION SUMMARY REPORT
+ResNet50 - Breast Cancer Detection
+======================================================================
+
+📅 Evaluation Date: 2026-02-02 20:44:00
+🏗️  Model: breast_cancer_resnet50
+📁 Model Path: D:\SheHealth Sneka final year project\models\breast_cancer_resnet50_best.h5
+
+📊 DATASET:
+   Test Samples: 76
+   Classes: benign, malignant, normal
+
+🎯 OVERALL PERFORMANCE:
+   Accuracy:              0.6447 (64.47%)
+   Correct Predictions:   49
+   Incorrect Predictions: 27
+
+📈 PER-CLASS PERFORMANCE:
+
+   BENIGN:
+      Precision: 0.4706
+      Recall:    1.0000
+      F1-Score:  0.6400
+      AUC:       0.8061
+      Support:   24
+
+   MALIGNANT:
+      Precision: 1.0000
+      Recall:    0.7812
+      F1-Score:  0.8772
+      AUC:       0.9986
+      Support:   32
+
+   NORMAL:
+      Precision: 0.0000
+      Recall:    0.0000
+      F1-Score:  0.0000
+      AUC:       1.0000
+      Support:   20
+
+🔍 CONFIDENCE ANALYSIS:
+   Mean Confidence (Overall):   0.7978
+   Mean Confidence (Correct):   0.8283
+   Mean Confidence (Incorrect): 0.7425
+
+📂 GENERATED FILES:
+   ✓ Confusion matrices (raw & normalized)
+   ✓ ROC curves
+   ✓ Precision-Recall curves
+   ✓ Per-class metrics visualization
+   ✓ Confidence distribution plots
+   ✓ Grad-CAM visualizations (9 samples)
+   ✓ Misclassification analysis
+   ✓ Classification report (CSV)
+   ✓ Evaluation results (JSON)
+
+💡 KEY INSIGHTS:
+   - Model achieves 64.47% accuracy on test set
+   - 27 samples misclassified
+   - Grad-CAM visualizations show model attention on relevant regions
+   - Model confidence is moderate (mean: 0.798)
+
+🎓 RECOMMENDATIONS:
+   1. Consider additional training or data augmentation
+   2. Monitor performance on new data in production
+   3. Implement confidence thresholds for uncertain predictions
+   4. Use Grad-CAM for explaining predictions to medical professionals
+
+======================================================================

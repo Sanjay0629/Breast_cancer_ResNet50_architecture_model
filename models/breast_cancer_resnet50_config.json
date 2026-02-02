@@ -1,0 +1,20 @@
+{
+  "img_height": 224,
+  "img_width": 224,
+  "channels": 3,
+  "batch_size": 32,
+  "epochs": 50,
+  "learning_rate": 0.0001,
+  "num_classes": 3,
+  "class_names": [
+    "benign",
+    "malignant",
+    "normal"
+  ],
+  "dropout_rate": 0.5,
+  "early_stopping_patience": 10,
+  "reduce_lr_patience": 5,
+  "reduce_lr_factor": 0.5,
+  "model_name": "breast_cancer_resnet50",
+  "timestamp": "20260202_195242"
+}

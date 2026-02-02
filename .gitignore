@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyz
+*.pyw
+
+# Virtual Environments
+venv/
+env/
+.env
+.venv/
+
+# IDEs
+.vscode/
+.idea/
+
+# Large Files (GitHub limit is 100MB)
+# Exclude entire models directory if you want to be safe, or specific extensions
+*.h5
+*.model
+*.weights
+*.pt
+*.pth
+*.tar.gz
+
+# Specific large files identified
+models/breast_cancer_resnet_model.h5

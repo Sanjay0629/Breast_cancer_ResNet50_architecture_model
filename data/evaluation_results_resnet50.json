@@ -1,0 +1,68 @@
+{
+  "model_name": "breast_cancer_resnet50",
+  "evaluation_date": "2026-02-02T20:43:19.647592",
+  "test_samples": 76,
+  "overall_metrics": {
+    "accuracy": 0.6447368421052632,
+    "correct_predictions": 49,
+    "incorrect_predictions": 27
+  },
+  "per_class_metrics": {
+    "benign": {
+      "precision": 0.47058823529411764,
+      "recall": 1.0,
+      "f1-score": 0.64,
+      "support": 24
+    },
+    "malignant": {
+      "precision": 1.0,
+      "recall": 0.78125,
+      "f1-score": 0.8771929824561403,
+      "support": 32
+    },
+    "normal": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 20
+    }
+  },
+  "auc_scores": {
+    "benign": 0.8060897435897435,
+    "malignant": 0.9985795454545455,
+    "normal": 1.0
+  },
+  "average_precision_scores": {
+    "benign": 0.7371529427970266,
+    "malignant": 0.9980764678030303,
+    "normal": 1.0
+  },
+  "confidence_stats": {
+    "mean_overall": 0.7977811098098755,
+    "std_overall": 0.11465167999267578,
+    "mean_correct": 0.8282637596130371,
+    "mean_incorrect": 0.7424606084823608
+  },
+  "confusion_matrix": [
+    [
+      24,
+      0,
+      0
+    ],
+    [
+      7,
+      25,
+      0
+    ],
+    [
+      20,
+      0,
+      0
+    ]
+  ],
+  "class_names": [
+    "benign",
+    "malignant",
+    "normal"
+  ]
+}

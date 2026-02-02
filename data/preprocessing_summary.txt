@@ -1,0 +1,40 @@
+
+======================================================================
+DATA PREPROCESSING SUMMARY REPORT
+======================================================================
+
+📁 Raw Dataset Location: D:\SheHealth Sneka final year project\raw dataset
+📁 Processed Dataset Location: D:\SheHealth Sneka final year project\data\processed
+
+📊 DATASET STATISTICS:
+   Total Images: 502
+   Number of Classes: 3
+   Classes: benign, malignant, normal
+
+📈 CLASS DISTRIBUTION (Raw Dataset):
+   - Benign      :  158 images (31.47%)
+   - Malignant   :  211 images (42.03%)
+   - Normal      :  133 images (26.49%)
+
+🔀 DATA SPLIT:
+   - Training:    350 images (70%)
+   - Validation:   76 images (15%)
+   - Test:         76 images (15%)
+
+📝 SPLIT DISTRIBUTION:
+   Benign      : Train=110 | Val= 24 | Test= 24
+   Malignant   : Train=147 | Val= 32 | Test= 32
+   Normal      : Train= 93 | Val= 20 | Test= 20
+
+✅ STATUS:
+   ✓ Images organized into train/val/test directories
+   ✓ Split information saved to CSV
+   ✓ Class distribution verified
+   ✓ Visualizations generated and saved
+
+🎯 NEXT STEPS:
+   1. Run EDA analysis (optional)
+   2. Proceed to ResNet50 model training
+   3. Implement data augmentation during training
+
+======================================================================
